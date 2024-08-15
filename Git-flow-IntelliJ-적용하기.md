@@ -22,5 +22,8 @@ brew install git-flow-avh
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/dadc1e09-631c-4cf3-a045-5a14a8e77889">
 
 - feature > keep local : 머지해도 나의 로컬환경에 feature 브랜치를 남기겠다는 옵션
-- feature > keep local : 머지해도 나의 로컬환경에 feature 브랜치를 남기겠다는 옵션
-- feature > keep local : 머지해도 나의 로컬환경에 feature 브랜치를 남기겠다는 옵션
+- feature > keep remote : (자유) 머지해도 GitHub repo에 feature 브랜치를 남기겠다는 옵션
+- feature > Do not fast-forward when merging, always create commit : (필수로 해주세요) 머지 시 merge commit을 만들겠다는 옵션
+- feature > Push on finish feature : feature finish 할 때 자동으로 remote repo에 push하겠다는 옵션
+- release > Push on finish release : release finish 할 때 자동으로 remote repo에 push하겠다는 옵션
+- release > keep remote : (자유) 머지해도 GitHub repo에 release 브랜치를 남기겠다는 옵션
