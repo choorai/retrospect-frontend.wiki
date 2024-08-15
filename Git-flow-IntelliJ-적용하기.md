@@ -40,3 +40,25 @@ brew install git-flow-avh
 
 # 2. Git Flow 사용법
 ## 2.1 새로운 기능을 개발할 때
+
+구현할 기능에 대응되는 티켓을 확인합니다.
+
+![image](https://github.com/user-attachments/assets/a2713dce-7135-47d5-aa0e-6fa9206634f5)
+
+
+이후 IntelliJ `feature start` 를 클릭합니다.
+
+![image](https://github.com/user-attachments/assets/1af9992e-6e6d-495c-ad88-22efff3e89a6)
+
+
+브랜치 이름은 다음과 같은 형식으로 만들어줍니다.
+```text
+RH-{Jira Number}_{task description}
+```
+
+![image](https://github.com/user-attachments/assets/7c668b4c-1034-4af2-b138-870fa13d4f55)
+
+
+정상적으로 브랜치가 생성된 것을 확인하실 수 있습니다.
+
+![image](https://github.com/user-attachments/assets/0244d9c2-c160-4fa6-9205-d2b2daade62d)
