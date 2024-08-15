@@ -27,7 +27,7 @@ npm start
 
 이후 `localhost:3000`으로 접근이 정상적으로 되는지 확인.
 
-## IntelliJ Setting
+## IntelliJ Run configuration setting
 `Run Configuration` 에 진입.
 
 ![image](https://github.com/user-attachments/assets/2f7ec72e-6301-4c1c-8937-6a63d130a3bb)
@@ -43,12 +43,13 @@ npm 관련 설정 추가.
 ![image](https://github.com/user-attachments/assets/baa6d64f-144c-4d7e-a1ba-9f7fed672696)
 
 
-## IntelliJ Code style
-아래 사진과 동일하게 셋팅.
+## IntelliJ Code style configuration
+JS, TS, HTML에 대해서 아래 사진과 동일하게 셋팅.
 
 ![image](https://github.com/user-attachments/assets/f41a4981-3461-467a-b0f2-86bbff2ad597)
 
 ![image](https://github.com/user-attachments/assets/ec2c990a-7672-45cf-9de2-f7d08f4bd922)
 
+![image](https://github.com/user-attachments/assets/06be48f8-8d47-4740-8039-8bf99a63b7a9)
 
 
