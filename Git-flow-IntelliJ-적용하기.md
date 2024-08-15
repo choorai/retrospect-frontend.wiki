@@ -62,3 +62,25 @@ RH-{Jira Number}_{task description}
 정상적으로 브랜치가 생성된 것을 확인하실 수 있습니다.
 
 ![image](https://github.com/user-attachments/assets/0244d9c2-c160-4fa6-9205-d2b2daade62d)
+
+## 2.2 리뷰가 완료됐을 때
+리뷰가 완료되면, IntelliJ에서 `finish feature`를 클릭해줍니다. 이와 같은 과정을 거치면 `develop`브랜치에 feature 브랜치가 merge 됩니다.
+
+![image](https://github.com/user-attachments/assets/5fce4182-dc1c-4a85-8c51-3a6522dc461c)
+
+## 2.3 Release 할 때
+기본적으로 `main` 브랜치에 merge된 이후 실환경에 반영이 될 것입니다.
+
+release 브랜치 생성을 위해서 아래 `Start Release`를 클릭해주세요. 브랜치명은 배포할 앱의 버전을 기입합니다. (버전은 다 같이 논의)
+
+![image](https://github.com/user-attachments/assets/04800e97-620a-417c-a9ba-967d83084c48)
+
+![image](https://github.com/user-attachments/assets/81fb3052-55d1-44c4-bfbc-28f5118f10d8)
+
+릴리즈 브랜치에서는 마지막으로 테스트를 진행하며 수정해야할 사항들을 반영합니다.
+
+이후 반영이 다 됐고, 배포할 준비가 됐다면 `RELEASENOTE.md` 를 작성하여 변경사항에 대해서 명시하고 PR을 올립니다.
+
+PR approve가 되면 `Finish Release`를 하여 `main` 브랜치에 merge 합니다.
+
+
