@@ -43,5 +43,12 @@ npm 관련 설정 추가.
 ![image](https://github.com/user-attachments/assets/baa6d64f-144c-4d7e-a1ba-9f7fed672696)
 
 
+## IntelliJ Code style
+아래 사진과 동일하게 셋팅.
+
+![image](https://github.com/user-attachments/assets/f41a4981-3461-467a-b0f2-86bbff2ad597)
+
+![image](https://github.com/user-attachments/assets/ec2c990a-7672-45cf-9de2-f7d08f4bd922)
+
 
 
