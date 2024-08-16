@@ -49,3 +49,45 @@ export default App;
 그러나 위 방식으로는 route 관리가 어려울 것이 염려되어서 모듈화하기로 했습니다.
 
 [모듈화 참고 자료](https://stackoverflow.com/questions/65425884/react-router-v6-error-useroutes-may-be-used-only-in-the-context-of-a-route)
+
+모듈화 후 코드
+```javascript
+import React from 'react';
+import { BrowserRouter as Router, useRoutes } from 'react-router-dom';
+import './App.css';
+import routes from './routes';
+
+const App: React.FC = () => {
+  return useRoutes(routes);
+};
+
+// App에서는 Router를 사용할 수가 없어서 wrapper 객체를 만들어서 사용
+const AppWrapper: React.FC = () => {
+  return (
+    <Router>
+      <App />
+    </Router>
+  );
+};
+
+export default AppWrapper;
+```
+
+```javascript
+import { RouteObject } from 'react-router-dom';
+import homeRoutes from './HomeRoutes';
+import mainServiceRoutes from './MainServiceRoutes';
+import reHubTemplateRoutes from './ReHubTemplatesRoutes';
+import ourStoryRoutes from './OurStoryRoutes';
+import customerSupportRoutes from './CustomerSupportRoutes';
+
+const routes: RouteObject[] = [
+  ...homeRoutes,
+  ...mainServiceRoutes,
+  ...reHubTemplateRoutes,
+  ...ourStoryRoutes,
+  ...customerSupportRoutes,
+];
+
+export default routes;
+```
