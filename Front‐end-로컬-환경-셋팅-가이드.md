@@ -50,6 +50,8 @@ JS, TS, HTML에 대해서 아래 사진과 동일하게 셋팅.
 
 ![image](https://github.com/user-attachments/assets/ec2c990a-7672-45cf-9de2-f7d08f4bd922)
 
+![image](https://github.com/user-attachments/assets/4cc08617-d406-409b-a528-a8328084d3cb)
+
 ![image](https://github.com/user-attachments/assets/06be48f8-8d47-4740-8039-8bf99a63b7a9)
 
 
