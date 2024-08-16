@@ -14,3 +14,38 @@ React를 처음 접하면서 best practice를 매번 찾으며 진행할 필요�
 [참고한 블로그 글](https://medium.com/@aysunitai/mastering-react-routing-a-comprehensive-guide-86d5ad0d5df)
 
 React 프레임워크 자체에서는 기본적인 내장 route 기능이 없다고 합니다. 따라서 주로 사용되는 의존성은 [`react-router-dom`](https://reactrouter.com/en/main/start/tutorial) 패키지라고 합니다.
+
+`App.tsx`에서 정의해서 사용하면 아래와 같은 코드가 완성됩니다.
+```javascript
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import './App.css';
+import HomePage from './pages/page';
+import CustomerSupportPage from './pages/customer_support/page';
+import OurStoryPage from './pages/our_story/page';
+import MainServicePage from './pages/main_service/page';
+import ReHubTemplatesPage from './pages/re_hub_templates/page';
+
+const App: React.FC = () => {
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/main-service" element={<MainServicePage />} />
+        <Route path="/rehub-templates" element={<ReHubTemplatesPage />} />
+        <Route path="/our-story" element={<OurStoryPage />} />
+        <Route path="/customer-support" element={<CustomerSupportPage />} />
+      </Routes>
+    </Router>
+  );
+};
+
+export default App;
+```
+
+<br>
+<br>
+
+그러나 위 방식으로는 route 관리가 어려울 것이 염려되어서 모듈화하기로 했습니다.
+
+[모듈화 참고 자료](https://stackoverflow.com/questions/65425884/react-router-v6-error-useroutes-may-be-used-only-in-the-context-of-a-route)
