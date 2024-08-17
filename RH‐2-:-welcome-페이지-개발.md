@@ -10,6 +10,9 @@ React를 처음 접하면서 best practice를 매번 찾으며 진행할 필요�
 2. 적절한 project directory 구조
 3. welcome 페이지 작성법
 
+<br>
+<br>
+
 ## 1. Routing 하는 방법
 [참고한 블로그 글](https://medium.com/@aysunitai/mastering-react-routing-a-comprehensive-guide-86d5ad0d5df)
 
@@ -92,7 +95,21 @@ const routes: RouteObject[] = [
 export default routes;
 ```
 
+<br>
+<br>
+
 ## 2. 원하는 폰트 적용
 이번에 적용해야할 폰트는 2개.
 - 한글 : 구름 산스 ([링크](https://goorm-sans.goorm.io/))
 - 영어 : Manrope ([링크](https://fonts.google.com/selection/embed))
+
+<br>
+<br>
+
+## 3. `*.module.css` 적용
+CSS 스타일을 각 페이지 component별 적용을 위해서, `*.module.css` 방식으로 스타일을 import 하도록 하는 구조를 채택해봤음.
+
+=> CSS의 스코프를 각 컴포넌트에 한정시킬 수 있음.
+
+- [CSS module 방식 선언](https://velog.io/@hoonnn/React-CSS%EC%97%90-%EB%8C%80%ED%95%9C-%EC%8B%AC%EC%98%A4%ED%95%9C-%EA%B3%A0%EC%B0%B0#--%EB%AA%A8%EB%93%88-css-css-modules-%EB%B0%A9%EC%8B%9D)
+- [TypeScript에서 `*.module.css` import type error 발생할 경우 해결](https://stackoverflow.com/questions/69056475/cannot-find-module-module-css-or-its-corresponding-type-declarations)
