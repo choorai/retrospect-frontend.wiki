@@ -91,3 +91,8 @@ const routes: RouteObject[] = [
 
 export default routes;
 ```
+
+## 2. 원하는 폰트 적용
+이번에 적용해야할 폰트는 2개.
+- 한글 : 구름 산스 ([링크](https://goorm-sans.goorm.io/))
+- 영어 : Manrope ([링크](https://fonts.google.com/selection/embed))
