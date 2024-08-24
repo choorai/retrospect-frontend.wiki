@@ -7,6 +7,12 @@
 # 가이드
 ## 1. directory 구조
 프로젝트의 src directory 구조는 아래와 같습니다. 개발할 때 참고해주시면 감사하겠습니다. 
+- `styles/` : CSS 파일
+- `constants/` : 상수 선언 파일
+- `types/` : 타입 선언 파일
+- `components/` : 컴포넌트 파일
+- `pages/` : 화면에 노출될 페이지 파일
+- `routes/` : 라우팅 경로 선언 파일
 
 ```text
 ./src
@@ -29,9 +35,13 @@
 ...
 │   └── re_hub_templates
 │       └── page.tsx
-└── routes                   // 각 화면이 노출될 url path가 정의된 directory
-    ├── HomeRoutes.tsx       // 메인 페이지의 url path 정의
-    ├── ...
-    └── index.tsx            // 각 정의된 url path를 모아놓은 곳
-
+├── routes                   // 각 화면이 노출될 url path가 정의된 directory
+│   ├── HomeRoutes.tsx       // 메인 페이지의 url path 정의
+│   ├── ...
+│   └── index.tsx            // 각 정의된 url path를 모아놓은 곳
+├── styles                   // CSS 파일을 모아놓은 곳
+│   ├── re_hub_templates     // re_hub_template 컴포넌트들의 CSS 파일을 모아놓은 곳
+│   ├── ...
+│   └── index.tsx            // 각 정의된 url path를 모아놓은 곳
+└── constants                // 상수 파일 모아놓은 곳
 ```
