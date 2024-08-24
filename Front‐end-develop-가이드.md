@@ -5,7 +5,14 @@
 <br>
 
 # 가이드
-## 1. directory 구조
+## 1. 파일 및 디렉토리 네이밍
+- directory : camel case 로 작성해주세요
+- file name
+  - page : pascal case
+  - component : pascal case
+  - CSS : pascal case (+ `.module` postfix 추가)
+
+## 2. directory 구조
 프로젝트의 src directory 구조는 아래와 같습니다. 개발할 때 참고해주시면 감사하겠습니다. 
 - `styles/` : CSS 파일
 - `constants/` : 상수 선언 파일
