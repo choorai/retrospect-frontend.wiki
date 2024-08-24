@@ -6,7 +6,7 @@
 
 # 가이드
 ## 1. 파일 및 디렉토리 네이밍
-- directory : camel case 로 작성해주세요 `retrospectSetting/`
+- directory : camel case 로 작성해주세요 ex) `retrospectSetting/`
 - file name
   - page : pascal case ex) `RetropectSettingPage.tsx`
   - component : pascal case ex) `TimeSetting.tsx`
