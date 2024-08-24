@@ -6,11 +6,11 @@
 
 # 가이드
 ## 1. 파일 및 디렉토리 네이밍
-- directory : camel case 로 작성해주세요
+- directory : camel case 로 작성해주세요 `retrospectSetting/`
 - file name
-  - page : pascal case
-  - component : pascal case
-  - CSS : pascal case (+ `.module` postfix 추가)
+  - page : pascal case ex) `RetropectSettingPage.tsx`
+  - component : pascal case ex) `TimeSetting.tsx`
+  - CSS : pascal case (+ `.module` postfix 추가) `TimeSetting.module.css`
 
 ## 2. directory 구조
 프로젝트의 src directory 구조는 아래와 같습니다. 개발할 때 참고해주시면 감사하겠습니다. 
